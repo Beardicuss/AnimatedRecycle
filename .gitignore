@@ -1,0 +1,28 @@
+# Visual Studio files
+.vs/
+*.vsidx
+*.vssidx
+*.user
+*.suo
+*.bin
+*.obj
+*.pdb
+*.cache
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Bb]uild/
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# OS files
+.DS_Store
+Thumbs.db
