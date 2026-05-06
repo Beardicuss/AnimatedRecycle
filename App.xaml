@@ -1,27 +1,8 @@
-﻿using System;
-using System.Windows;
-using System.Windows.Threading;
-
-namespace RecycleGoblin
-{
-    public partial class App : Application
-    {
-        private RecycleWatcher watcher;
-        private DispatcherTimer timer;
-
-        protected override void OnStartup(StartupEventArgs e)
-        {
-            base.OnStartup(e);
-
-            watcher = new RecycleWatcher(
-                @"C:\Icons\HeadClosed.ico",
-                @"C:\Icons\HeadOpen.ico"
-            );
-
-            timer = new DispatcherTimer();
-            timer.Interval = TimeSpan.FromMilliseconds(500);
-            timer.Tick += (_, __) => watcher.Refresh();
-            timer.Start();
-        }
-    }
-}
+﻿<Application x:Class="RecycleGoblin.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>

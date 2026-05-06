@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "d:\\Projects\\In progress\\AnimatedRecycle\\RecycleGoblin.csproj",
+      "projectUniqueName": "D:\\Projects\\In progress\\AnimatedRecycle\\RecycleGoblin.csproj",
       "projectName": "RecycleGoblin",
-      "projectPath": "d:\\Projects\\In progress\\AnimatedRecycle\\RecycleGoblin.csproj",
+      "projectPath": "D:\\Projects\\In progress\\AnimatedRecycle\\RecycleGoblin.csproj",
       "packagesPath": "C:\\Users\\DanTe\\.nuget\\packages\\",
-      "outputPath": "d:\\Projects\\In progress\\AnimatedRecycle\\obj\\",
+      "outputPath": "D:\\Projects\\In progress\\AnimatedRecycle\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -71,7 +71,7 @@
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           },
-          "Microsoft.WindowsDesktop.App.WPF": {
+          "Microsoft.WindowsDesktop.App": {
             "privateAssets": "none"
           }
         },
